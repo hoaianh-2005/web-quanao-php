@@ -1,0 +1,73 @@
+/* public/css/why-choose-us.css */
+
+/* Cột chứa hình - cho phép absolute */
+.why-choose-section .col-lg-5 {
+    position: relative;
+    min-height: 500px; /* Đảm bảo đủ chỗ cho hình */
+}
+
+/* Hình quảng cáo - TO, DÀI, RỘNG */
+.promo-img {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    width: 360px !important;     /* Tăng kích thước */
+    max-width: none !important;
+    height: auto;
+    border-radius: 28px !important;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    z-index: 10;
+    background: #fff;
+}
+
+.promo-img img {
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    border-radius: 28px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Dấu chấm trang trí */
+.dot-line {
+    position: absolute;
+    top: 50%;
+    right: 380px;
+    transform: translateY(-50%);
+    width: 90px;
+    height: 90px;
+    border: 2.5px dotted #ffc107;
+    border-radius: 50%;
+    opacity: 0.7;
+    z-index: 5;
+}
+
+/* Responsive: Tablet & Mobile */
+@media (max-width: 992px) {
+    .why-choose-section .col-lg-5 {
+        min-height: auto;
+    }
+    .promo-img {
+        position: static;
+        transform: none;
+        width: 300px !important;
+        margin: 40px auto 0;
+        display: block;
+    }
+    .dot-line {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .promo-img {
+        width: 260px !important;
+        border-radius: 20px !important;
+    }
+    .promo-img img {
+        border-radius: 20px;
+    }
+}
